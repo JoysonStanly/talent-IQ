@@ -1,4 +1,4 @@
-import { SignedIn, SignedOut, SignInButton, SignUpButton, UserButton } from '@clerk/clerk-react';
+import { SignInButton } from '@clerk/clerk-react';
 
 import './App.css'
 
